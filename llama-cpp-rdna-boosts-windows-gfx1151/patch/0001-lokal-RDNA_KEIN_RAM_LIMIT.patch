@@ -1,0 +1,40 @@
+From a2995649cec81526981480107196d465cf810485 Mon Sep 17 00:00:00 2001
+From: EVO-X2 lokal <noreply@localhost>
+Date: Fri, 27 Nov 2026 20:25:16 +0100
+Subject: [PATCH] =?UTF-8?q?lokal:=20RDNA=5FKEIN=5FRAM=5FLIMIT=20=C3=BCbers?=
+ =?UTF-8?q?pringt=20die=20RAM-Pr=C3=BCfung=20des=20GTT-Stores=20(EVO-X2=20?=
+ =?UTF-8?q?Windows,=20BIOS-VRAM-Reserve)?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+---
+ src/llama-model-loader.cpp | 12 +++++++++++-
+ 1 file changed, 11 insertions(+), 1 deletion(-)
+
+diff --git a/src/llama-model-loader.cpp b/src/llama-model-loader.cpp
+index d49f5cecb..fa1009e5d 100644
+--- a/src/llama-model-loader.cpp
++++ b/src/llama-model-loader.cpp
+@@ -960,7 +960,17 @@ void llama_model_loader::plan_gtt_expert_store(int n_layer_trunk) {
+     // precedent, 2026-10-19: 121 GiB resident + 13 GiB swap on a 123 GiB box, then a thrashing run).  Reaching this
+     // point with such a model means streaming is not available, for one of exactly four reasons, and the fix differs
+     // per reason -- so say which and refuse, before a byte is read.
+-    if (fit_cap_now == 0 || weights_total > fit_cap_now) {
++    // Lokaler Patch (EVO-X2, Windows): Bei fester BIOS-VRAM-Reserve liegen die Gewichte im dedizierten Speicher,
++    // nicht im Windows-RAM, den MemAvailable meldet. RDNA_KEIN_RAM_LIMIT=1 überspringt die Prüfung.
++    static const bool ram_limit_aus = [] {
++        const char * e = getenv("RDNA_KEIN_RAM_LIMIT");
++        return e != nullptr && atoi(e) != 0;
++    }();
++    if (ram_limit_aus) {
++        LLAMA_LOG_WARN("%s: RDNA_KEIN_RAM_LIMIT=1: RAM-Prüfung übersprungen (Gewichte %.1f MiB, MemAvailable %.1f MiB)\n",
++                       __func__, (double) weights_total / mib, (double) avail / mib);
++    }
++    if (!ram_limit_aus && (fit_cap_now == 0 || weights_total > fit_cap_now)) {
+         // #319: name the constraint that actually binds, and give the fix for THAT one.  The pre-fix chain said
+         // "the arena is unavailable on this device" whenever the arena declined for its own size reasons, and
+         // recommended `-lme` to an operator who had already passed it.
+-- 
+2.55.0.windows.3
+

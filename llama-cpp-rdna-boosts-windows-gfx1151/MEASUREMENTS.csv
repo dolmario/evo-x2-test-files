@@ -1,0 +1,19 @@
+model,quantization,backend,build,test,tokens_per_second
+Qwen3.8-27B,UD-Q4_K_XL,Vulkan,b11580,pp512,330
+Qwen3.8-27B,UD-Q4_K_XL,Vulkan,b12755,pp512,335
+Qwen3.8-27B,UD-Q4_K_XL,ROCm upstream,b12649,pp512,371
+Qwen3.8-27B,UD-Q4_K_XL,ROCm rdna-boosts,r368 plus local patch,pp512,456
+Qwen3.8-27B,UD-Q4_K_XL,Vulkan,b11580,tg128,12.4
+Qwen3.8-27B,UD-Q4_K_XL,Vulkan,b12755,tg128,12.4
+Qwen3.8-27B,UD-Q4_K_XL,ROCm upstream,b12649,tg128,12.0
+Qwen3.8-27B,UD-Q4_K_XL,ROCm rdna-boosts,r368 plus local patch,tg128,12.5
+Qwen3.8-27B,UD-Q4_K_XL,Vulkan,b11580,16k prompt processing,237
+Qwen3.8-27B,UD-Q4_K_XL,ROCm upstream,b12649,16k prompt processing,321
+Qwen3.8-27B,UD-Q4_K_XL,ROCm rdna-boosts,r368 plus local patch,16k prompt processing,360
+Qwen3.8-27B,UD-Q4_K_XL,Vulkan,b11580,16k generation,11.7
+Qwen3.8-27B,UD-Q4_K_XL,ROCm upstream,b12649,16k generation,10.9
+Qwen3.8-27B,UD-Q4_K_XL,ROCm rdna-boosts,r368 plus local patch,16k generation,11.7
+Qwen3.6-35B-A3B,UD-Q4_K_XL,Vulkan,b11580,pp512,1621
+Qwen3.6-35B-A3B,UD-Q4_K_XL,ROCm rdna-boosts,r368 plus local patch,pp512,2185
+Qwen3.6-35B-A3B,UD-Q4_K_XL,Vulkan,b11580,tg128,60.5
+Qwen3.6-35B-A3B,UD-Q4_K_XL,ROCm rdna-boosts,r368 plus local patch,tg128,58.4

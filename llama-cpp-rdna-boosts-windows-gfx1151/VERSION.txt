@@ -1,0 +1,10 @@
+llama.cpp + llama-cpp-rdna-boosts – Windows-Build gfx1151
+Gebaut:            27.11.2026, EVO-X2 (Ryzen AI Max+ 395, Radeon 8060S), Windows 11
+rdna-boosts:       v18-919794500-r368 (Commit d829586b6d404d2549e980eadeedf004f476f079)
+llama.cpp-Basis:   919794500, nach apply-all.sh Tree bc7898a2cfa2f5268160579a2933ed42f6168d76
+Lokaler Patch:     a2995649cec81526981480107196d465cf810485 (RDNA_KEIN_RAM_LIMIT, nur mit Umgebungsvariable aktiv)
+ROCm/TheRock:      10.1.0 (pip rocm[libraries,devel,device-gfx1151]), amdhip64_7.dll Dateiversion 10.0.3684.0
+Compiler:          Clang aus ROCm 10.1 pip, VS Build Tools 2026 (18.12), CMake 4.4.4, Ninja
+CMake:             -DGGML_HIP=ON -DGPU_TARGETS=gfx1151 -DGGML_HIP_GRAPHS=ON -DLLAMA_CURL=OFF -DCMAKE_BUILD_TYPE=Release
+CPU-Backend:       -march=native (Zen 5), ohne OpenSSL (kein HTTPS)
+Paket erstellt:    28.11.2026 (Dateien bytegleich zum geprüften Build, der seit 27.11. im Dauerbetrieb läuft)

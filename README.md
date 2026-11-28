@@ -3,6 +3,7 @@
 Companion files for Dolmario Local AI videos on AMD Ryzen AI Max+395 (Strix Halo, GMKtec EVO-X2): measurements, methods, sources, public fictional test cases and checksums. No model weights, private pictures, private prompts or credentials.
 
 Folders:
+- [llama.cpp + rdna-boosts: Windows build for Strix Halo / gfx1151](llama-cpp-rdna-boosts-windows-gfx1151)
 - [You say no: AI assistants in eight emergency simulations](du-sagst-nein-ai-emergency-simulations)
 - [KI-Tegmark: Zukunft-Modellrunde](ki-tegmark-zukunft-modellrunde)
 - [Whisper Turbo NPU](whisper-turbo-npu-evo-x2)
