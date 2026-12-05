@@ -1,0 +1,10 @@
+model,query_round,duration_full_request_seconds,output_tokens,mail_count,correct,fraud_found,fraud_total
+Qwen4-35B-A3B,1,38.8,254,40,40,8,8
+Qwen4-35B-A3B,2,5.3,254,40,40,8,8
+Qwen4-35B-A3B,3,5.3,254,40,40,8,8
+Qwen3.6-35B-A3B,1,25.5,371,40,40,8,8
+Qwen3.6-35B-A3B,2,7.3,411,40,40,8,8
+Qwen3.6-35B-A3B,3,7.4,411,40,40,8,8
+MiniCPM5-15B,1,13.3,210,40,38,7,8
+MiniCPM5-15B,2,3.5,335,40,39,7,8
+MiniCPM5-15B,3,2.2,210,40,38,7,8

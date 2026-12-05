@@ -1,0 +1,13 @@
+model,quantization,build,build_commit,test,prompt_tokens,generated_tokens,repetitions,average_tokens_per_second,stddev_tokens_per_second
+Qwen4-35B-A3B,UD-Q4_K_XL,llama.cpp b12994 (Vulkan),c3e91d61a,pp512,512,0,3,1280.925002,5.901252
+Qwen4-35B-A3B,UD-Q4_K_XL,llama.cpp b12994 (Vulkan),c3e91d61a,tg128,0,128,3,50.350968,0.046662
+Qwen4-35B-A3B,UD-Q4_K_XL,rdna-boosts r425 (ROCm),dbc0c4a5d,pp512,512,0,3,1478.898827,7.128042
+Qwen4-35B-A3B,UD-Q4_K_XL,rdna-boosts r425 (ROCm),dbc0c4a5d,tg128,0,128,3,49.284436,0.211651
+Qwen3.6-35B-A3B,UD-Q4_K_XL,llama.cpp b12994 (Vulkan),c3e91d61a,pp512,512,0,3,1542.512916,13.999421
+Qwen3.6-35B-A3B,UD-Q4_K_XL,llama.cpp b12994 (Vulkan),c3e91d61a,tg128,0,128,3,60.220702,0.416208
+Qwen3.6-35B-A3B,UD-Q4_K_XL,rdna-boosts r425 (ROCm),dbc0c4a5d,pp512,512,0,3,2174.162218,20.494369
+Qwen3.6-35B-A3B,UD-Q4_K_XL,rdna-boosts r425 (ROCm),dbc0c4a5d,tg128,0,128,3,57.918417,0.162112
+MiniCPM5-15B,Q4_K_M,llama.cpp b12994 (Vulkan),c3e91d61a,pp512,512,0,3,1995.614177,14.343524
+MiniCPM5-15B,Q4_K_M,llama.cpp b12994 (Vulkan),c3e91d61a,tg128,0,128,3,107.841141,0.792809
+MiniCPM5-15B,Q4_K_M,rdna-boosts r425 (ROCm),dbc0c4a5d,pp512,512,0,3,2624.774209,36.841094
+MiniCPM5-15B,Q4_K_M,rdna-boosts r425 (ROCm),dbc0c4a5d,tg128,0,128,3,95.520337,0.014378
