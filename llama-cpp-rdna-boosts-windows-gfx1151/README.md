@@ -1,3 +1,6 @@
+> **Newer build without the local patch:** [r439](../llama-cpp-rdna-boosts-windows-gfx1151-r439). The MoE load fix is upstream since r436; this r368 page documents the older build and the measurements shown in the earlier video.
+> **Neuerer Build ohne lokalen Patch:** [r439](../llama-cpp-rdna-boosts-windows-gfx1151-r439). Die Korrektur steckt seit r436 im Original; diese Seite beschreibt den älteren r368-Build und die Messwerte aus dem früheren Video.
+
 # Windows download · Strix Halo / gfx1151
 
 [Download ZIP (187,215,825 bytes)](https://github.com/dolmario/evo-x2-test-files/releases/download/r368-gfx1151-20261128/llama-rdna-boosts-r368-win-gfx1151.zip) · [Release and checksum](https://github.com/dolmario/evo-x2-test-files/releases/tag/r368-gfx1151-20261128)

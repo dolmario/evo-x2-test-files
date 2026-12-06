@@ -16,7 +16,7 @@ The throughput comparison used `llama.cpp b12994` with Vulkan and `rdna-boosts r
 
 ## Windows download
 
-The public [Dolmario r368 Windows build for Strix Halo (gfx1151)](https://github.com/dolmario/evo-x2-test-files/releases/download/r368-gfx1151-20261128/llama-rdna-boosts-r368-win-gfx1151.zip) is an earlier build. This video’s measurements used our locally built r425 with a RAM patch. The [upstream r425 release](https://github.com/stew675/llama-cpp-rdna-boosts/releases/tag/v18-81a22ceb7-r425) provides the patch set and release metadata.
+The public [Dolmario r439 Windows build for Strix Halo (gfx1151)](https://github.com/dolmario/evo-x2-test-files/tree/main/llama-cpp-rdna-boosts-windows-gfx1151-r439) is the unmodified upstream release and needs no local patch: the Windows MoE load fix is upstream since r436 ([issue #439](https://github.com/stew675/llama-cpp-rdna-boosts/issues/439)). Qwen4 needs `-lzm on` on Windows. This video's measurements used our locally built r425 with a RAM patch; we re-checked the same Qwen4 file with r439 afterwards (pp512 1261, tg128 49.9 tokens/s, see the r439 folder). The earlier [r368 build](https://github.com/dolmario/evo-x2-test-files/tree/main/llama-cpp-rdna-boosts-windows-gfx1151) is superseded. The [upstream r425 release](https://github.com/stew675/llama-cpp-rdna-boosts/releases/tag/v18-81a22ceb7-r425) provides the patch set and release metadata used for the video.
 
 ## Inbox task
 

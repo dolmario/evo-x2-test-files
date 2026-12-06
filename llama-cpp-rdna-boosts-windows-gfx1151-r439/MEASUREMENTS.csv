@@ -1,0 +1,7 @@
+model,quantization,backend,build,test,tokens_per_second
+Qwen4-35B-A3B,UD-Q4_K_XL,Vulkan,b12994,pp512,1280.93
+Qwen4-35B-A3B,UD-Q4_K_XL,Vulkan,b12994,tg128,50.35
+Qwen4-35B-A3B,UD-Q4_K_XL,ROCm rdna-boosts,r439 (-lzm on),pp512,1261.28
+Qwen4-35B-A3B,UD-Q4_K_XL,ROCm rdna-boosts,r439 (-lzm on),tg128,49.91
+Qwen4-35B-A3B,UD-Q4_K_XL,ROCm rdna-boosts,r439 (-lzm on),prefill 73444 tokens,1176.58
+Qwen4-35B-A3B,UD-Q4_K_XL,ROCm rdna-boosts,r439 (-lzm on),decode after 73444-token prompt,39.42
